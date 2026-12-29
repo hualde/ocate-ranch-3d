@@ -1,0 +1,394 @@
+{
+ "property": {
+  "name": "Ocate Ranch",
+  "acres": 852.1,
+  "price": "$2,100,000",
+  "county": "Mora County, New Mexico",
+  "brokerage": "Great Western Ranch and Land",
+  "listingUrl": "https://www.gwranchandland.com/property/ocate-ranch/gw",
+  "elevationRangeFt": [
+   7290,
+   7520
+  ],
+  "creekMiles": 0.69,
+  "creekMilesAlongBoundary": 0.94,
+  "surveyAcres": 852.07,
+  "gisAcres": 852.1,
+  "parcelsCount": 1
+ },
+ "origin": {
+  "lon": -105.0745,
+  "lat": 36.1949,
+  "mPerDegLon": 89941.39588749972,
+  "mPerDegLat": 110963.5856892736,
+  "baseElevationM": 2221.92
+ },
+ "inner": {
+  "minE": -4032.0,
+  "maxE": 4032.0,
+  "minN": -4032.0,
+  "maxN": 4032.0,
+  "nx": 1345,
+  "nz": 1345,
+  "step": 6.0,
+  "minElevM": 2176.9326171875,
+  "maxElevM": 2669.19775390625
+ },
+ "outer": {
+  "minE": -40320.0,
+  "maxE": 40320.0,
+  "minN": -40320.0,
+  "maxN": 40320.0,
+  "nx": 1681,
+  "nz": 1681,
+  "step": 48.0,
+  "minElevM": 1773.2218017578125,
+  "maxElevM": 4003.5048828125,
+  "holeCol0": 756,
+  "holeCol1": 924,
+  "holeRow0": 756,
+  "holeRow1": 924
+ },
+ "insets": [
+  {
+   "e": 0.0,
+   "n": 0.0,
+   "half": 1260.0
+  }
+ ],
+ "chm": {
+  "nx": 806,
+  "nz": 806,
+  "maxHeightM": 33.15
+ },
+ "trees": {
+  "heightScale": 1.3,
+  "coreScale": 0.32,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 431574,
+  "hydroSegments": 97,
+  "roadsCount": 585,
+  "buildingsCount": 211
+ },
+ "qualityAudit": {
+  "totalPlants": 431574,
+  "totalTrees": 413478,
+  "onRanchTrees": 19453,
+  "onRanchShrubs": 8019,
+  "crownsDetected": 353161,
+  "lowShrub": 18096,
+  "douglasFir": 31091,
+  "aspen": 5681,
+  "spruce": 6177,
+  "ponderosaPine": 291125,
+  "willow": 3498,
+  "cottonwood": 846,
+  "gambelOak": 30048,
+  "pinonJuniper": 45012,
+  "crownsTouchingRiver": 0,
+  "crownsTouchingCreeks": 0,
+  "crownsTouchingDitches": 0,
+  "crownsTouchingDraws": 0,
+  "crownsTouchingPondsAndReservoirs": 0,
+  "crownsTouchingRoofs": 0,
+  "waterPolygonsChecked": 158,
+  "streamSegmentsChecked": 97,
+  "roofsChecked": 1046
+ },
+ "anchors": {
+  "highPoint": [
+   -176.0,
+   828.0
+  ],
+  "barn": [
+   -479.8,
+   -586.3
+  ],
+  "tank": [
+   -415.0,
+   786.0
+  ],
+  "corrals": [
+   -670.0,
+   702.0
+  ],
+  "wellNorth": [
+   -214.9,
+   676.9
+  ],
+  "wellSouth": [
+   -415.0,
+   -695.1
+  ],
+  "mesa": [
+   [
+    190.0,
+    60.0
+   ],
+   [
+    160.0,
+    -480.0
+   ],
+   [
+    60.0,
+    620.0
+   ],
+   [
+    330.0,
+    -700.0
+   ]
+  ],
+  "rim": [
+   [
+    -165.0,
+    60.0
+   ],
+   [
+    -20.0,
+    -330.0
+   ],
+   [
+    -190.0,
+    470.0
+   ],
+   [
+    -290.0,
+    -720.0
+   ]
+  ],
+  "escarpment": [
+   [
+    395.0,
+    -950.0
+   ],
+   [
+    560.0,
+    -560.0
+   ]
+  ],
+  "meadows": [
+   [
+    -780.0,
+    -80.0
+   ],
+   [
+    -760.0,
+    480.0
+   ],
+   [
+    -620.0,
+    960.0
+   ]
+  ],
+  "pines": [
+   [
+    430.0,
+    470.0
+   ],
+   [
+    -200.0,
+    820.0
+   ],
+   [
+    820.0,
+    -60.0
+   ],
+   [
+    720.0,
+    330.0
+   ]
+  ],
+  "oak": [
+   [
+    556.0,
+    362.0
+   ],
+   [
+    765.0,
+    215.0
+   ]
+  ],
+  "arroyo": [
+   -262.0,
+   -560.0
+  ],
+  "creek": [
+   [
+    -972.6,
+    -610.6
+   ],
+   [
+    -469.8,
+    -679.7
+   ],
+   [
+    -306.6,
+    -971.6
+   ],
+   [
+    -897.6,
+    -603.1
+   ],
+   [
+    -697.1,
+    -633.9
+   ],
+   [
+    -266.1,
+    -1077.6
+   ]
+  ],
+  "ocateCreek": [
+   [
+    1176.5,
+    -101.9
+   ],
+   [
+    1078.0,
+    631.3
+   ],
+   [
+    1369.5,
+    -866.0
+   ]
+  ],
+  "highway": [
+   869.2,
+   196.3
+  ],
+  "entry": [
+   [
+    707.0,
+    548.0
+   ],
+   [
+    1040.0,
+    -290.0
+   ]
+  ],
+  "ocate": [
+   2377.1,
+   -2141.8
+  ],
+  "peaks": [
+   [
+    "Agua Fria Peak",
+    -12000.0,
+    18336.0,
+    0
+   ],
+   [
+    "Cerro Vista",
+    -30432.0,
+    4320.0,
+    0
+   ],
+   [
+    "Osha Mountain",
+    -23520.0,
+    12288.0,
+    0
+   ],
+   [
+    "Ocate Mesa",
+    -10512.0,
+    7200.0,
+    0
+   ],
+   [
+    "La Mesa",
+    -12192.0,
+    4944.0,
+    0
+   ],
+   [
+    "Cerro Montoso",
+    -9024.0,
+    -6240.0,
+    0
+   ],
+   [
+    "Apache Peak",
+    -6768.0,
+    20736.0,
+    0
+   ],
+   [
+    "Ocate Peak",
+    3312.0,
+    -3238.0,
+    0
+   ],
+   [
+    "Halls Peak",
+    864.0,
+    3792.0,
+    0
+   ],
+   [
+    "Cooks Peak",
+    2736.0,
+    5184.0,
+    0
+   ],
+   [
+    "LeFebres Mesa",
+    -6192.0,
+    -1488.0,
+    0
+   ],
+   [
+    "Los Naranjos Peak",
+    5712.0,
+    -3840.0,
+    0
+   ],
+   [
+    "Cerro Pelon",
+    1200.0,
+    -11088.0,
+    0
+   ],
+   [
+    "Rayado Peak",
+    1488.0,
+    20400.0,
+    0
+   ],
+   [
+    "Tolby Peak",
+    -9120.0,
+    32640.0,
+    0
+   ],
+   [
+    "Cerro Negro",
+    12192.0,
+    -9456.0,
+    0
+   ],
+   [
+    "Laguna Salada Mesa",
+    -5664.0,
+    11376.0,
+    0
+   ]
+  ]
+ },
+ "sources": [
+  "Boundary survey plat, 2022, 852.07 acres, linked from the listing; placed on the 2024 photo by its fences",
+  "USGS 3DEP 1 m elevation model, NM_NRCS_FEMA_Northeast_2017 lidar",
+  "USGS lidar point clouds, NM_USFSEnchantedCircle_D24 and NM_Northeast_B3_2018 (plant and roof heights)",
+  "USDA NAIP, 4 July 2024, 4-band, 0.3 m",
+  "Meta / WRI canopy height model v2",
+  "Copernicus Sentinel-2, December 2025",
+  "USGS NHD, re-traced on lidar",
+  "New Mexico OSE well records CR-06438 and CR-06439",
+  "FEMA / ORNL USA Structures",
+  "USGS GNIS",
+  "LANDFIRE 2023",
+  "OpenStreetMap"
+ ]
+}
